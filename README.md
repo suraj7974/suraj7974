@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="Dotted black and white portrait of Suraj Patel, with code scrolling in the reflection of his sunglasses">
+  <img src="assets/suraj-portrait.webp" width="100%" alt="Dotted black and white portrait of Suraj Patel, with code scrolling in the reflection of his sunglasses">
 </p>
 
 <h3 align="center">A passionate full stack developer from India</h3>
@@ -30,17 +30,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" alt=""></p>
 
 <p align="center">
-  <img width="410" src="https://streak-stats.demolab.com/?user=suraj7974&background=0D1117&hide_border=true&ring=FF4326&fire=FF4326&currStreakLabel=FF4326&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=97A1B1&stroke=2A313C" alt="GitHub streak">
-  <img width="410" src="https://github-readme-stats-salesp07.vercel.app/api?username=suraj7974&count_private=true&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=ff4326&icon_color=ff4326&text_color=e6edf3&ring_color=ff4326&hide_border=true" alt="GitHub stats">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=suraj7974&count_private=true&show_icons=true&bg_color=0d1117&title_color=ff4326&icon_color=ff4326&text_color=e6edf3&ring_color=ff4326&hide_border=true" alt="GitHub stats with grade">
-</p>
-
-<p align="center">
+  <img width="410" src="https://github-readme-stats-salesp07.vercel.app/api?username=suraj7974&count_private=true&show_icons=true&bg_color=0d1117&title_color=ff4326&icon_color=ff4326&text_color=e6edf3&ring_color=ff4326&hide_border=true" alt="GitHub stats with grade">
   <a href="https://vaunt.dev"><img width="410" src="https://api.vaunt.dev/v1/github/entities/suraj7974/contributions?format=svg&private=true" alt="Public and private contributions"></a>
-  <img width="370" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=suraj7974&layout=compact&langs_count=6&bg_color=0d1117&title_color=ff4326&icon_color=ff4326&text_color=e6edf3&ring_color=ff4326&hide_border=true" alt="Top languages">
 </p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" alt=""></p>
