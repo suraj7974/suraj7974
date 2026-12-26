@@ -17,8 +17,6 @@
   <a href="https://github.com/suraj7974/"><img src="https://img.shields.io/badge/Recursion-ff4326?style=for-the-badge" alt="Recursion"></a>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" alt=""></p>
-
 <h2 align="center">Languages, Frameworks, Tools</h2>
 
 <p align="center">
