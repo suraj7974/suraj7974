@@ -35,5 +35,12 @@
 <p align="center"><img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" alt=""></p>
 
 <p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/about-small.svg">
+    <img src="assets/about.svg" width="100%" alt="I build web platforms, AI systems and open source. Commit now, regret never. Momoi from momoisay, dancing.">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://holopin.io/@suraj7974"><img src="https://holopin.me/suraj7974" alt="Suraj's Holopin badge board"></a>
 </p>
